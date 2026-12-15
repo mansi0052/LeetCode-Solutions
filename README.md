@@ -46,6 +46,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
+| [0006-zigzag-conversion](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0006-zigzag-conversion) |
 ## Dynamic Programming
 |  |
 | ------- |
