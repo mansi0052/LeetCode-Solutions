@@ -30,6 +30,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0014-longest-common-prefix](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 | [0016-3sum-closest](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0016-3sum-closest) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 ## Hash Table
 |  |
@@ -62,6 +63,7 @@
 | [0005-longest-palindromic-substring](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
 | [0016-3sum-closest](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0016-3sum-closest) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 ## String
 |  |
 | ------- |
