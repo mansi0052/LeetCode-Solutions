@@ -39,6 +39,7 @@
 | [0041-first-missing-positive](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0041-first-missing-positive) |
 | [0045-jump-game-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0045-jump-game-ii) |
 | [0047-permutations-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0047-permutations-ii) |
+| [0049-group-anagrams](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 ## Hash Table
 |  |
@@ -49,6 +50,7 @@
 | [0030-substring-with-concatenation-of-all-words](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0036-valid-sudoku](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0041-first-missing-positive) |
+| [0049-group-anagrams](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 ## Binary Indexed Tree
 |  |
@@ -94,6 +96,7 @@
 | [0032-longest-valid-parentheses](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0032-longest-valid-parentheses) |
 | [0043-multiply-strings](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0043-multiply-strings) |
 | [0044-wildcard-matching](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0044-wildcard-matching) |
+| [0049-group-anagrams](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -116,6 +119,7 @@
 | ------- |
 | [0016-3sum-closest](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0016-3sum-closest) |
 | [0047-permutations-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0047-permutations-ii) |
+| [0049-group-anagrams](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 ## Backtracking
 |  |
 | ------- |
