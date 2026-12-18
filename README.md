@@ -25,6 +25,7 @@
 | [0021-merge-two-sorted-lists](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0025-reverse-nodes-in-k-group) |
+| [0044-wildcard-matching](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0044-wildcard-matching) |
 ## Array
 |  |
 | ------- |
@@ -90,6 +91,7 @@
 | [0030-substring-with-concatenation-of-all-words](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0032-longest-valid-parentheses](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0032-longest-valid-parentheses) |
 | [0043-multiply-strings](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0043-multiply-strings) |
+| [0044-wildcard-matching](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0044-wildcard-matching) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -97,6 +99,7 @@
 | [0010-regular-expression-matching](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0010-regular-expression-matching) |
 | [0022-generate-parentheses](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0032-longest-valid-parentheses) |
+| [0044-wildcard-matching](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0044-wildcard-matching) |
 ## Manacher
 |  |
 | ------- |
@@ -163,4 +166,8 @@
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0043-multiply-strings) |
+## Greedy
+|  |
+| ------- |
+| [0044-wildcard-matching](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0044-wildcard-matching) |
 <!---LeetCode Topics End-->
