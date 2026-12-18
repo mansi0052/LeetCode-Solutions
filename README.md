@@ -17,6 +17,7 @@
 | [0012-integer-to-roman](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
 | [0043-multiply-strings](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0043-multiply-strings) |
+| [0048-rotate-image](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0048-rotate-image) |
 ## Recursion
 |  |
 | ------- |
@@ -39,6 +40,7 @@
 | [0041-first-missing-positive](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0041-first-missing-positive) |
 | [0045-jump-game-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0045-jump-game-ii) |
 | [0047-permutations-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0047-permutations-ii) |
+| [0048-rotate-image](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 ## Hash Table
@@ -171,6 +173,7 @@
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0036-valid-sudoku) |
+| [0048-rotate-image](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0048-rotate-image) |
 ## Simulation
 |  |
 | ------- |
