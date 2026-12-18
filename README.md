@@ -37,6 +37,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0036-valid-sudoku](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0041-first-missing-positive) |
+| [0045-jump-game-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0045-jump-game-ii) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 ## Hash Table
 |  |
@@ -100,6 +101,7 @@
 | [0022-generate-parentheses](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0032-longest-valid-parentheses) |
 | [0044-wildcard-matching](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0044-wildcard-matching) |
+| [0045-jump-game-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0045-jump-game-ii) |
 ## Manacher
 |  |
 | ------- |
@@ -170,4 +172,5 @@
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0044-wildcard-matching) |
+| [0045-jump-game-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0045-jump-game-ii) |
 <!---LeetCode Topics End-->
