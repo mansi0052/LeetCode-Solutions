@@ -128,6 +128,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0022-generate-parentheses) |
 | [0047-permutations-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0047-permutations-ii) |
+| [0052-n-queens-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0052-n-queens-ii) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -183,4 +184,8 @@
 | ------- |
 | [0044-wildcard-matching](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0044-wildcard-matching) |
 | [0045-jump-game-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0045-jump-game-ii) |
+## Algorithm X
+|  |
+| ------- |
+| [0052-n-queens-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0052-n-queens-ii) |
 <!---LeetCode Topics End-->
