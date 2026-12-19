@@ -45,6 +45,7 @@
 | [0048-rotate-image](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0055-jump-game](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0055-jump-game) |
+| [0056-merge-intervals](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0057-insert-interval) |
 | [0059-spiral-matrix-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0059-spiral-matrix-ii) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
@@ -129,6 +130,7 @@
 | [0016-3sum-closest](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0016-3sum-closest) |
 | [0047-permutations-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0056-merge-intervals) |
 ## Backtracking
 |  |
 | ------- |
@@ -198,4 +200,8 @@
 |  |
 | ------- |
 | [0052-n-queens-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0052-n-queens-ii) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
