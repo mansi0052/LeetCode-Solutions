@@ -42,6 +42,7 @@
 | [0047-permutations-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0049-group-anagrams) |
+| [0055-jump-game](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0055-jump-game) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 ## Hash Table
 |  |
@@ -108,6 +109,7 @@
 | [0032-longest-valid-parentheses](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0032-longest-valid-parentheses) |
 | [0044-wildcard-matching](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0044-wildcard-matching) |
 | [0045-jump-game-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0045-jump-game-ii) |
+| [0055-jump-game](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0055-jump-game) |
 ## Manacher
 |  |
 | ------- |
@@ -184,6 +186,7 @@
 | ------- |
 | [0044-wildcard-matching](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0044-wildcard-matching) |
 | [0045-jump-game-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0045-jump-game-ii) |
+| [0055-jump-game](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0055-jump-game) |
 ## Algorithm X
 |  |
 | ------- |
