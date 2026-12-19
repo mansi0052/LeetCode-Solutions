@@ -44,6 +44,7 @@
 | [0049-group-anagrams](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0055-jump-game](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0055-jump-game) |
 | [0057-insert-interval](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0057-insert-interval) |
+| [0059-spiral-matrix-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0059-spiral-matrix-ii) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 ## Hash Table
 |  |
@@ -179,10 +180,12 @@
 | ------- |
 | [0036-valid-sudoku](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0036-valid-sudoku) |
 | [0048-rotate-image](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0048-rotate-image) |
+| [0059-spiral-matrix-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0059-spiral-matrix-ii) |
 ## Simulation
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0043-multiply-strings) |
+| [0059-spiral-matrix-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0059-spiral-matrix-ii) |
 ## Greedy
 |  |
 | ------- |
