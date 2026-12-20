@@ -50,6 +50,7 @@
 | [0056-merge-intervals](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0057-insert-interval) |
 | [0059-spiral-matrix-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0059-spiral-matrix-ii) |
+| [0063-unique-paths-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0063-unique-paths-ii) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 ## Hash Table
 |  |
@@ -120,6 +121,7 @@
 | [0045-jump-game-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0062-unique-paths) |
+| [0063-unique-paths-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0063-unique-paths-ii) |
 ## Manacher
 |  |
 | ------- |
@@ -189,6 +191,7 @@
 | [0036-valid-sudoku](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0036-valid-sudoku) |
 | [0048-rotate-image](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0048-rotate-image) |
 | [0059-spiral-matrix-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0059-spiral-matrix-ii) |
+| [0063-unique-paths-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0063-unique-paths-ii) |
 ## Simulation
 |  |
 | ------- |
