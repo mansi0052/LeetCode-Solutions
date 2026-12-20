@@ -21,6 +21,7 @@
 | [0048-rotate-image](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0048-rotate-image) |
 | [0060-permutation-sequence](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0060-permutation-sequence) |
 | [0062-unique-paths](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0062-unique-paths) |
+| [0066-plus-one](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0066-plus-one) |
 ## Recursion
 |  |
 | ------- |
@@ -52,6 +53,7 @@
 | [0059-spiral-matrix-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0064-minimum-path-sum) |
+| [0066-plus-one](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 ## Hash Table
 |  |
