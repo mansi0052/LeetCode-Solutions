@@ -134,6 +134,7 @@
 | [0068-text-justification](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0068-text-justification) |
 | [0071-simplify-path](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0071-simplify-path) |
 | [0072-edit-distance](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0072-edit-distance) |
+| [0087-scramble-string](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0087-scramble-string) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -149,6 +150,7 @@
 | [0064-minimum-path-sum](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0064-minimum-path-sum) |
 | [0072-edit-distance](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0072-edit-distance) |
 | [0085-maximal-rectangle](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0085-maximal-rectangle) |
+| [0087-scramble-string](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0087-scramble-string) |
 ## Manacher
 |  |
 | ------- |
