@@ -120,6 +120,7 @@
 | [0065-valid-number](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0065-valid-number) |
 | [0067-add-binary](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0067-add-binary) |
 | [0068-text-justification](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0068-text-justification) |
+| [0071-simplify-path](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0071-simplify-path) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -196,6 +197,7 @@
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0032-longest-valid-parentheses) |
+| [0071-simplify-path](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0071-simplify-path) |
 ## Matrix
 |  |
 | ------- |
