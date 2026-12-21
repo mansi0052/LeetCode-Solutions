@@ -27,6 +27,7 @@
 | [0066-plus-one](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0069-sqrtx) |
+| [0089-gray-code](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0089-gray-code) |
 ## Recursion
 |  |
 | ------- |
@@ -174,6 +175,7 @@
 | [0047-permutations-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0047-permutations-ii) |
 | [0052-n-queens-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0052-n-queens-ii) |
 | [0077-combinations](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0077-combinations) |
+| [0089-gray-code](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0089-gray-code) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -256,6 +258,7 @@
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0067-add-binary) |
+| [0089-gray-code](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0089-gray-code) |
 ## Newton's Method
 |  |
 | ------- |
