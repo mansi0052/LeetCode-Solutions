@@ -137,6 +137,7 @@
 | [0071-simplify-path](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0071-simplify-path) |
 | [0072-edit-distance](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0072-edit-distance) |
 | [0087-scramble-string](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0087-scramble-string) |
+| [0093-restore-ip-addresses](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0093-restore-ip-addresses) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -177,6 +178,7 @@
 | [0052-n-queens-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0052-n-queens-ii) |
 | [0077-combinations](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0077-combinations) |
 | [0089-gray-code](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0089-gray-code) |
+| [0093-restore-ip-addresses](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0093-restore-ip-addresses) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
