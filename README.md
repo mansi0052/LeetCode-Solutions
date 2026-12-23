@@ -78,6 +78,7 @@
 | [0120-triangle](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0120-triangle) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
+| [0128-longest-consecutive-sequence](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0128-longest-consecutive-sequence) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 ## Hash Table
 |  |
@@ -93,6 +94,7 @@
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0127-word-ladder](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0127-word-ladder) |
+| [0128-longest-consecutive-sequence](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0128-longest-consecutive-sequence) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 ## Binary Indexed Tree
 |  |
@@ -377,4 +379,8 @@
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0127-word-ladder) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
