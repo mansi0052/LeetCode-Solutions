@@ -19,6 +19,7 @@
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0138-copy-list-with-random-pointer](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0138-copy-list-with-random-pointer) |
+| [0143-reorder-list](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0143-reorder-list) |
 ## Math
 |  |
 | ------- |
@@ -44,6 +45,7 @@
 | [0025-reverse-nodes-in-k-group](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0025-reverse-nodes-in-k-group) |
 | [0044-wildcard-matching](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0044-wildcard-matching) |
 | [0060-permutation-sequence](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0060-permutation-sequence) |
+| [0143-reorder-list](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0143-reorder-list) |
 ## Array
 |  |
 | ------- |
@@ -142,6 +144,7 @@
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0086-partition-list) |
+| [0143-reorder-list](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0143-reorder-list) |
 ## String
 |  |
 | ------- |
@@ -276,6 +279,7 @@
 | [0071-simplify-path](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0071-simplify-path) |
 | [0085-maximal-rectangle](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0085-maximal-rectangle) |
 | [0094-binary-tree-inorder-traversal](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0094-binary-tree-inorder-traversal) |
+| [0143-reorder-list](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0143-reorder-list) |
 ## Matrix
 |  |
 | ------- |
