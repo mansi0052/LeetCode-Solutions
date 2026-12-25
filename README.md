@@ -80,6 +80,7 @@
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0128-longest-consecutive-sequence](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0134-gas-station](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0134-gas-station) |
+| [0135-candy](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0135-candy) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 ## Hash Table
 |  |
@@ -287,6 +288,7 @@
 | [0055-jump-game](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0134-gas-station) |
+| [0135-candy](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0135-candy) |
 ## Algorithm X
 |  |
 | ------- |
