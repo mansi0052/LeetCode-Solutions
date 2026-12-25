@@ -83,6 +83,7 @@
 | [0134-gas-station](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0134-gas-station) |
 | [0135-candy](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0135-candy) |
 | [0139-word-break](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0140-word-break-ii) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 ## Hash Table
 |  |
@@ -102,6 +103,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0138-copy-list-with-random-pointer](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0138-copy-list-with-random-pointer) |
 | [0139-word-break](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0140-word-break-ii) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 ## Binary Indexed Tree
 |  |
@@ -171,6 +173,7 @@
 | [0126-word-ladder-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0127-word-ladder) |
 | [0139-word-break](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0140-word-break-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -197,6 +200,7 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0139-word-break](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0140-word-break-ii) |
 ## Manacher
 |  |
 | ------- |
@@ -206,6 +210,7 @@
 | ------- |
 | [0014-longest-common-prefix](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 | [0139-word-break](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0140-word-break-ii) |
 ## Sorting
 |  |
 | ------- |
@@ -226,6 +231,7 @@
 | [0095-unique-binary-search-trees-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0095-unique-binary-search-trees-ii) |
 | [0113-path-sum-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0113-path-sum-ii) |
 | [0126-word-ladder-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0126-word-ladder-ii) |
+| [0140-word-break-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0140-word-break-ii) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -406,6 +412,7 @@
 |  |
 | ------- |
 | [0139-word-break](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0140-word-break-ii) |
 ## Brute-Force Search
 |  |
 | ------- |
