@@ -20,6 +20,7 @@
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0138-copy-list-with-random-pointer](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0138-copy-list-with-random-pointer) |
 | [0143-reorder-list](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0143-reorder-list) |
+| [0147-insertion-sort-list](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0147-insertion-sort-list) |
 ## Math
 |  |
 | ------- |
@@ -221,6 +222,7 @@
 | [0047-permutations-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0056-merge-intervals) |
+| [0147-insertion-sort-list](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0147-insertion-sort-list) |
 ## Backtracking
 |  |
 | ------- |
