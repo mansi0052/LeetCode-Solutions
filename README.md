@@ -21,6 +21,7 @@
 | [0138-copy-list-with-random-pointer](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0138-copy-list-with-random-pointer) |
 | [0143-reorder-list](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0143-reorder-list) |
 | [0147-insertion-sort-list](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0147-insertion-sort-list) |
+| [0148-sort-list](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0148-sort-list) |
 ## Math
 |  |
 | ------- |
@@ -132,6 +133,7 @@
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0148-sort-list](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0148-sort-list) |
 ## Two Pointers
 |  |
 | ------- |
@@ -146,6 +148,7 @@
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0086-partition-list) |
 | [0143-reorder-list](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0143-reorder-list) |
+| [0148-sort-list](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0148-sort-list) |
 ## String
 |  |
 | ------- |
@@ -223,6 +226,7 @@
 | [0049-group-anagrams](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0056-merge-intervals) |
 | [0147-insertion-sort-list](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0147-insertion-sort-list) |
+| [0148-sort-list](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0148-sort-list) |
 ## Backtracking
 |  |
 | ------- |
@@ -245,6 +249,7 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0023-merge-k-sorted-lists) |
+| [0148-sort-list](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0148-sort-list) |
 ## Tournament Sort
 |  |
 | ------- |
