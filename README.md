@@ -95,6 +95,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0162-find-peak-element) |
+| [0164-maximum-gap](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0164-maximum-gap) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 ## Hash Table
 |  |
@@ -239,6 +240,7 @@
 | [0056-merge-intervals](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0056-merge-intervals) |
 | [0147-insertion-sort-list](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0148-sort-list) |
+| [0164-maximum-gap](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0164-maximum-gap) |
 ## Backtracking
 |  |
 | ------- |
@@ -466,4 +468,16 @@
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0155-min-stack) |
+## Bucket Sort
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0164-maximum-gap) |
+## Radix Sort
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0164-maximum-gap) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0164-maximum-gap) |
 <!---LeetCode Topics End-->
