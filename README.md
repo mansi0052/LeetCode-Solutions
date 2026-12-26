@@ -297,6 +297,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0155-min-stack](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0155-min-stack) |
 ## Matrix
 |  |
 | ------- |
@@ -456,4 +457,8 @@
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0149-max-points-on-a-line) |
+## Design
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0155-min-stack) |
 <!---LeetCode Topics End-->
