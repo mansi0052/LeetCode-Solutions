@@ -41,6 +41,7 @@
 | [0149-max-points-on-a-line](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0149-max-points-on-a-line) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0166-fraction-to-recurring-decimal](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0166-fraction-to-recurring-decimal) |
+| [0168-excel-sheet-column-title](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0168-excel-sheet-column-title) |
 ## Recursion
 |  |
 | ------- |
@@ -202,6 +203,7 @@
 | [0140-word-break-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0140-word-break-ii) |
 | [0165-compare-version-numbers](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0165-compare-version-numbers) |
 | [0166-fraction-to-recurring-decimal](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0166-fraction-to-recurring-decimal) |
+| [0168-excel-sheet-column-title](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0168-excel-sheet-column-title) |
 ## Dynamic Programming
 |  |
 | ------- |
