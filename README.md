@@ -162,6 +162,7 @@
 | [0143-reorder-list](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0143-reorder-list) |
 | [0148-sort-list](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0160-intersection-of-two-linked-lists) |
+| [0165-compare-version-numbers](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0165-compare-version-numbers) |
 ## String
 |  |
 | ------- |
@@ -194,6 +195,7 @@
 | [0127-word-ladder](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0127-word-ladder) |
 | [0139-word-break](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0140-word-break-ii) |
+| [0165-compare-version-numbers](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0165-compare-version-numbers) |
 ## Dynamic Programming
 |  |
 | ------- |
