@@ -43,6 +43,7 @@
 | [0166-fraction-to-recurring-decimal](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0166-fraction-to-recurring-decimal) |
 | [0168-excel-sheet-column-title](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0171-excel-sheet-column-number) |
+| [0172-factorial-trailing-zeroes](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0172-factorial-trailing-zeroes) |
 ## Recursion
 |  |
 | ------- |
