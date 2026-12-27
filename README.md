@@ -101,6 +101,7 @@
 | [0162-find-peak-element](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0162-find-peak-element) |
 | [0164-maximum-gap](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0164-maximum-gap) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0174-dungeon-game](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0174-dungeon-game) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 ## Hash Table
 |  |
@@ -234,6 +235,7 @@
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0139-word-break](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0140-word-break-ii) |
+| [0174-dungeon-game](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0174-dungeon-game) |
 ## Manacher
 |  |
 | ------- |
@@ -329,6 +331,7 @@
 | [0064-minimum-path-sum](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0085-maximal-rectangle](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0085-maximal-rectangle) |
+| [0174-dungeon-game](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0174-dungeon-game) |
 ## Simulation
 |  |
 | ------- |
