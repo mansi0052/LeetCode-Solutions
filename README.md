@@ -118,6 +118,7 @@
 | [0216-combination-sum-iii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0216-combination-sum-iii) |
 | [0218-the-skyline-problem](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0218-the-skyline-problem) |
 | [0219-contains-duplicate-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0219-contains-duplicate-ii) |
+| [0220-contains-duplicate-iii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0220-contains-duplicate-iii) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 ## Hash Table
 |  |
@@ -299,6 +300,7 @@
 | [0179-largest-number](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0218-the-skyline-problem](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0218-the-skyline-problem) |
+| [0220-contains-duplicate-iii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0220-contains-duplicate-iii) |
 ## Backtracking
 |  |
 | ------- |
@@ -342,6 +344,7 @@
 | [0187-repeated-dna-sequences](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0187-repeated-dna-sequences) |
 | [0209-minimum-size-subarray-sum](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0219-contains-duplicate-ii) |
+| [0220-contains-duplicate-iii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0220-contains-duplicate-iii) |
 ## String Matching
 |  |
 | ------- |
@@ -556,6 +559,7 @@
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0164-maximum-gap) |
+| [0220-contains-duplicate-iii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0220-contains-duplicate-iii) |
 ## Radix Sort
 |  |
 | ------- |
@@ -611,4 +615,5 @@
 |  |
 | ------- |
 | [0218-the-skyline-problem](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0218-the-skyline-problem) |
+| [0220-contains-duplicate-iii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0220-contains-duplicate-iii) |
 <!---LeetCode Topics End-->
