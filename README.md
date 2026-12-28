@@ -117,6 +117,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0216-combination-sum-iii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0216-combination-sum-iii) |
 | [0218-the-skyline-problem](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0218-the-skyline-problem) |
+| [0219-contains-duplicate-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0219-contains-duplicate-ii) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 ## Hash Table
 |  |
@@ -144,6 +145,7 @@
 | [0202-happy-number](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0205-isomorphic-strings) |
 | [0208-implement-trie-prefix-tree](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0208-implement-trie-prefix-tree) |
+| [0219-contains-duplicate-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0219-contains-duplicate-ii) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 ## Binary Indexed Tree
 |  |
@@ -339,6 +341,7 @@
 | [0030-substring-with-concatenation-of-all-words](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0187-repeated-dna-sequences](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0187-repeated-dna-sequences) |
 | [0209-minimum-size-subarray-sum](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0209-minimum-size-subarray-sum) |
+| [0219-contains-duplicate-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0219-contains-duplicate-ii) |
 ## String Matching
 |  |
 | ------- |
