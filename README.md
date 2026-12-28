@@ -384,6 +384,7 @@
 | [0067-add-binary](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0067-add-binary) |
 | [0089-gray-code](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0089-gray-code) |
 | [0187-repeated-dna-sequences](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0187-repeated-dna-sequences) |
+| [0201-bitwise-and-of-numbers-range](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0201-bitwise-and-of-numbers-range) |
 ## Newton's Method
 |  |
 | ------- |
