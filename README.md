@@ -136,6 +136,7 @@
 | [0166-fraction-to-recurring-decimal](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0166-fraction-to-recurring-decimal) |
 | [0187-repeated-dna-sequences](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0187-repeated-dna-sequences) |
 | [0202-happy-number](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0202-happy-number) |
+| [0205-isomorphic-strings](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0205-isomorphic-strings) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 ## Binary Indexed Tree
 |  |
@@ -223,6 +224,7 @@
 | [0171-excel-sheet-column-number](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0171-excel-sheet-column-number) |
 | [0179-largest-number](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0179-largest-number) |
 | [0187-repeated-dna-sequences](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0187-repeated-dna-sequences) |
+| [0205-isomorphic-strings](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0205-isomorphic-strings) |
 ## Dynamic Programming
 |  |
 | ------- |
