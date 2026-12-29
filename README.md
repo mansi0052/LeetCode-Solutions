@@ -123,6 +123,7 @@
 | [0220-contains-duplicate-iii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0220-contains-duplicate-iii) |
 | [0221-maximal-square](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0221-maximal-square) |
 | [0228-summary-ranges](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0228-summary-ranges) |
+| [0229-majority-element-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0229-majority-element-ii) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 ## Hash Table
 |  |
@@ -151,6 +152,7 @@
 | [0205-isomorphic-strings](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0205-isomorphic-strings) |
 | [0208-implement-trie-prefix-tree](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0208-implement-trie-prefix-tree) |
 | [0219-contains-duplicate-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0219-contains-duplicate-ii) |
+| [0229-majority-element-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0229-majority-element-ii) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 ## Binary Indexed Tree
 |  |
@@ -307,6 +309,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0218-the-skyline-problem](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0218-the-skyline-problem) |
 | [0220-contains-duplicate-iii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0220-contains-duplicate-iii) |
+| [0229-majority-element-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0229-majority-element-ii) |
 ## Backtracking
 |  |
 | ------- |
@@ -635,4 +638,12 @@
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0225-implement-stack-using-queues) |
+## Counting
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0229-majority-element-ii) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
