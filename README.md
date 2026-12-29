@@ -49,6 +49,7 @@
 | [0202-happy-number](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0223-rectangle-area](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0223-rectangle-area) |
 | [0227-basic-calculator-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0227-basic-calculator-ii) |
+| [0231-power-of-two](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0231-power-of-two) |
 ## Recursion
 |  |
 | ------- |
@@ -61,6 +62,7 @@
 | [0060-permutation-sequence](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0060-permutation-sequence) |
 | [0143-reorder-list](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0143-reorder-list) |
 | [0203-remove-linked-list-elements](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0203-remove-linked-list-elements) |
+| [0231-power-of-two](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0231-power-of-two) |
 ## Array
 |  |
 | ------- |
@@ -437,6 +439,7 @@
 | [0089-gray-code](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0089-gray-code) |
 | [0187-repeated-dna-sequences](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0187-repeated-dna-sequences) |
 | [0201-bitwise-and-of-numbers-range](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0201-bitwise-and-of-numbers-range) |
+| [0231-power-of-two](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0231-power-of-two) |
 ## Newton's Method
 |  |
 | ------- |
