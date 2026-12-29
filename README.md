@@ -392,6 +392,7 @@
 | [0173-binary-search-tree-iterator](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0173-binary-search-tree-iterator) |
 | [0225-implement-stack-using-queues](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0225-implement-stack-using-queues) |
 | [0227-basic-calculator-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0227-basic-calculator-ii) |
+| [0232-implement-queue-using-stacks](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0232-implement-queue-using-stacks) |
 ## Matrix
 |  |
 | ------- |
@@ -579,6 +580,7 @@
 | [0208-implement-trie-prefix-tree](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0225-implement-stack-using-queues](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0232-implement-queue-using-stacks) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -644,6 +646,7 @@
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0232-implement-queue-using-stacks) |
 ## Counting
 |  |
 | ------- |
