@@ -47,6 +47,7 @@
 | [0172-factorial-trailing-zeroes](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0202-happy-number) |
+| [0223-rectangle-area](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0223-rectangle-area) |
 ## Recursion
 |  |
 | ------- |
@@ -543,6 +544,7 @@
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0149-max-points-on-a-line) |
+| [0223-rectangle-area](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0223-rectangle-area) |
 ## Euclidean Algorithm
 |  |
 | ------- |
