@@ -49,6 +49,7 @@
 | [0189-rotate-array](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0223-rectangle-area](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0223-rectangle-area) |
+| [0224-basic-calculator](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0227-basic-calculator-ii) |
 | [0231-power-of-two](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0231-power-of-two) |
 | [0233-number-of-digit-one](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0233-number-of-digit-one) |
@@ -64,6 +65,7 @@
 | [0060-permutation-sequence](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0060-permutation-sequence) |
 | [0143-reorder-list](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0143-reorder-list) |
 | [0203-remove-linked-list-elements](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0203-remove-linked-list-elements) |
+| [0224-basic-calculator](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0231-power-of-two) |
 | [0233-number-of-digit-one](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0233-number-of-digit-one) |
 | [0234-palindrome-linked-list](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0234-palindrome-linked-list) |
@@ -256,6 +258,7 @@
 | [0208-implement-trie-prefix-tree](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0212-word-search-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0212-word-search-ii) |
+| [0224-basic-calculator](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0227-basic-calculator-ii) |
 ## Dynamic Programming
 |  |
@@ -393,6 +396,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0173-binary-search-tree-iterator) |
+| [0224-basic-calculator](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0224-basic-calculator) |
 | [0225-implement-stack-using-queues](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0225-implement-stack-using-queues) |
 | [0227-basic-calculator-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0227-basic-calculator-ii) |
 | [0232-implement-queue-using-stacks](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0232-implement-queue-using-stacks) |
