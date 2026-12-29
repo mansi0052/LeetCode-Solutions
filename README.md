@@ -379,6 +379,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0173-binary-search-tree-iterator) |
+| [0225-implement-stack-using-queues](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0225-implement-stack-using-queues) |
 ## Matrix
 |  |
 | ------- |
@@ -560,6 +561,7 @@
 | [0173-binary-search-tree-iterator](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0173-binary-search-tree-iterator) |
 | [0208-implement-trie-prefix-tree](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0211-design-add-and-search-words-data-structure) |
+| [0225-implement-stack-using-queues](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0225-implement-stack-using-queues) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -621,4 +623,8 @@
 | ------- |
 | [0218-the-skyline-problem](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0218-the-skyline-problem) |
 | [0220-contains-duplicate-iii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0220-contains-duplicate-iii) |
+## Queue
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0225-implement-stack-using-queues) |
 <!---LeetCode Topics End-->
