@@ -461,6 +461,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0173-binary-search-tree-iterator](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0173-binary-search-tree-iterator) |
+| [0226-invert-binary-tree](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0226-invert-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -477,6 +478,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0200-number-of-islands](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0200-number-of-islands) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0211-design-add-and-search-words-data-structure) |
+| [0226-invert-binary-tree](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0226-invert-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -500,6 +502,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0173-binary-search-tree-iterator](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0173-binary-search-tree-iterator) |
+| [0226-invert-binary-tree](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0226-invert-binary-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -522,6 +525,7 @@
 | [0126-word-ladder-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0127-word-ladder) |
 | [0200-number-of-islands](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0200-number-of-islands) |
+| [0226-invert-binary-tree](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0226-invert-binary-tree) |
 ## Bidirectional Search
 |  |
 | ------- |
