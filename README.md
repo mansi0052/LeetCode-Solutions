@@ -56,6 +56,7 @@
 | [0241-different-ways-to-add-parentheses](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0241-different-ways-to-add-parentheses) |
 | [0258-add-digits](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0263-ugly-number) |
+| [0264-ugly-number-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0264-ugly-number-ii) |
 ## Recursion
 |  |
 | ------- |
@@ -166,6 +167,7 @@
 | [0219-contains-duplicate-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0242-valid-anagram) |
+| [0264-ugly-number-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0264-ugly-number-ii) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 ## Binary Indexed Tree
 |  |
@@ -302,6 +304,7 @@
 | [0221-maximal-square](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0221-maximal-square) |
 | [0233-number-of-digit-one](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0233-number-of-digit-one) |
 | [0241-different-ways-to-add-parentheses](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0241-different-ways-to-add-parentheses) |
+| [0264-ugly-number-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0264-ugly-number-ii) |
 ## Manacher
 |  |
 | ------- |
@@ -354,6 +357,7 @@
 | [0023-merge-k-sorted-lists](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0218-the-skyline-problem](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0218-the-skyline-problem) |
+| [0264-ugly-number-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0264-ugly-number-ii) |
 ## Merge Sort
 |  |
 | ------- |
