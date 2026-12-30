@@ -142,6 +142,7 @@
 | [0229-majority-element-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0229-majority-element-ii) |
 | [0274-h-index](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0274-h-index) |
 | [0275-h-index-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0275-h-index-ii) |
+| [0283-move-zeroes](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0283-move-zeroes) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 ## Hash Table
 |  |
@@ -230,6 +231,7 @@
 | [0189-rotate-array](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0234-palindrome-linked-list) |
+| [0283-move-zeroes](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0283-move-zeroes) |
 ## String
 |  |
 | ------- |
