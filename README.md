@@ -139,6 +139,7 @@
 | [0221-maximal-square](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0221-maximal-square) |
 | [0228-summary-ranges](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0228-summary-ranges) |
 | [0229-majority-element-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0229-majority-element-ii) |
+| [0274-h-index](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0274-h-index) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 ## Hash Table
 |  |
@@ -337,6 +338,7 @@
 | [0220-contains-duplicate-iii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0220-contains-duplicate-iii) |
 | [0229-majority-element-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0242-valid-anagram) |
+| [0274-h-index](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0274-h-index) |
 ## Backtracking
 |  |
 | ------- |
@@ -704,4 +706,8 @@
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0258-add-digits) |
+## Counting Sort
+|  |
+| ------- |
+| [0274-h-index](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0274-h-index) |
 <!---LeetCode Topics End-->
