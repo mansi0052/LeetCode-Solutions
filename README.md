@@ -176,6 +176,7 @@
 | [0229-majority-element-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [0264-ugly-number-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0264-ugly-number-ii) |
+| [0290-word-pattern](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0290-word-pattern) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 ## Binary Indexed Tree
 |  |
@@ -282,6 +283,7 @@
 | [0242-valid-anagram](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0257-binary-tree-paths) |
 | [0273-integer-to-english-words](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0273-integer-to-english-words) |
+| [0290-word-pattern](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0290-word-pattern) |
 ## Dynamic Programming
 |  |
 | ------- |
