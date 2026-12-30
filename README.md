@@ -58,6 +58,7 @@
 | [0263-ugly-number](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0264-ugly-number-ii) |
 | [0273-integer-to-english-words](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0273-integer-to-english-words) |
+| [0279-perfect-squares](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0279-perfect-squares) |
 ## Recursion
 |  |
 | ------- |
@@ -312,6 +313,7 @@
 | [0233-number-of-digit-one](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0233-number-of-digit-one) |
 | [0241-different-ways-to-add-parentheses](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0241-different-ways-to-add-parentheses) |
 | [0264-ugly-number-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0264-ugly-number-ii) |
+| [0279-perfect-squares](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0279-perfect-squares) |
 ## Manacher
 |  |
 | ------- |
@@ -580,6 +582,7 @@
 | [0127-word-ladder](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0127-word-ladder) |
 | [0200-number-of-islands](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0226-invert-binary-tree) |
+| [0279-perfect-squares](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0279-perfect-squares) |
 ## Bidirectional Search
 |  |
 | ------- |
@@ -717,4 +720,12 @@
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0278-first-bad-version) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0279-perfect-squares) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0279-perfect-squares) |
 <!---LeetCode Topics End-->
