@@ -195,6 +195,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0275-h-index-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0275-h-index-ii) |
+| [0278-first-bad-version](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0278-first-bad-version) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -712,4 +713,8 @@
 |  |
 | ------- |
 | [0274-h-index](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0274-h-index) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
