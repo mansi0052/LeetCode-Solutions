@@ -144,6 +144,7 @@
 | [0275-h-index-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0275-h-index-ii) |
 | [0283-move-zeroes](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0283-move-zeroes) |
 | [0284-peeking-iterator](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0284-peeking-iterator) |
+| [0289-game-of-life](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0289-game-of-life) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 ## Hash Table
 |  |
@@ -444,6 +445,7 @@
 | [0200-number-of-islands](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0200-number-of-islands) |
 | [0212-word-search-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0212-word-search-ii) |
 | [0221-maximal-square](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0221-maximal-square) |
+| [0289-game-of-life](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0289-game-of-life) |
 ## Simulation
 |  |
 | ------- |
@@ -452,6 +454,7 @@
 | [0067-add-binary](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0067-add-binary) |
 | [0068-text-justification](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0068-text-justification) |
 | [0258-add-digits](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0258-add-digits) |
+| [0289-game-of-life](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0289-game-of-life) |
 ## Greedy
 |  |
 | ------- |
