@@ -59,6 +59,7 @@
 | [0264-ugly-number-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0264-ugly-number-ii) |
 | [0273-integer-to-english-words](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0273-integer-to-english-words) |
 | [0279-perfect-squares](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0279-perfect-squares) |
+| [0292-nim-game](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0292-nim-game) |
 ## Recursion
 |  |
 | ------- |
@@ -738,4 +739,24 @@
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0279-perfect-squares) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0292-nim-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
