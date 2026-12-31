@@ -236,6 +236,7 @@
 | [0202-happy-number](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0283-move-zeroes) |
+| [0295-find-median-from-data-stream](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0295-find-median-from-data-stream) |
 ## String
 |  |
 | ------- |
@@ -351,6 +352,7 @@
 | [0229-majority-element-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [0274-h-index](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0274-h-index) |
+| [0295-find-median-from-data-stream](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0295-find-median-from-data-stream) |
 ## Backtracking
 |  |
 | ------- |
@@ -375,6 +377,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0218-the-skyline-problem](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0218-the-skyline-problem) |
 | [0264-ugly-number-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0264-ugly-number-ii) |
+| [0295-find-median-from-data-stream](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0295-find-median-from-data-stream) |
 ## Merge Sort
 |  |
 | ------- |
@@ -635,6 +638,7 @@
 | [0225-implement-stack-using-queues](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0232-implement-queue-using-stacks) |
 | [0284-peeking-iterator](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0284-peeking-iterator) |
+| [0295-find-median-from-data-stream](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0295-find-median-from-data-stream) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -759,4 +763,8 @@
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0292-nim-game) |
+## Data Stream
+|  |
+| ------- |
+| [0295-find-median-from-data-stream](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0295-find-median-from-data-stream) |
 <!---LeetCode Topics End-->
