@@ -178,6 +178,7 @@
 | [0242-valid-anagram](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [0264-ugly-number-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0264-ugly-number-ii) |
 | [0290-word-pattern](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0290-word-pattern) |
+| [0299-bulls-and-cows](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0299-bulls-and-cows) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 ## Binary Indexed Tree
 |  |
@@ -287,6 +288,7 @@
 | [0273-integer-to-english-words](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0273-integer-to-english-words) |
 | [0290-word-pattern](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0290-word-pattern) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0299-bulls-and-cows](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0299-bulls-and-cows) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -717,6 +719,7 @@
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0229-majority-element-ii) |
+| [0299-bulls-and-cows](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0299-bulls-and-cows) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
