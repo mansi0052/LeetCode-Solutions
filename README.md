@@ -286,6 +286,7 @@
 | [0257-binary-tree-paths](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0257-binary-tree-paths) |
 | [0273-integer-to-english-words](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0273-integer-to-english-words) |
 | [0290-word-pattern](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0290-word-pattern) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -525,6 +526,7 @@
 | [0226-invert-binary-tree](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0226-invert-binary-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0257-binary-tree-paths](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0257-binary-tree-paths) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -544,6 +546,7 @@
 | [0226-invert-binary-tree](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0226-invert-binary-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0257-binary-tree-paths](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0257-binary-tree-paths) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -570,6 +573,7 @@
 | [0226-invert-binary-tree](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0226-invert-binary-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0257-binary-tree-paths](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0257-binary-tree-paths) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -595,6 +599,7 @@
 | [0200-number-of-islands](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0226-invert-binary-tree) |
 | [0279-perfect-squares](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0279-perfect-squares) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 ## Bidirectional Search
 |  |
 | ------- |
@@ -639,6 +644,7 @@
 | [0232-implement-queue-using-stacks](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0232-implement-queue-using-stacks) |
 | [0284-peeking-iterator](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0284-peeking-iterator) |
 | [0295-find-median-from-data-stream](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0295-find-median-from-data-stream) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 ## Bucket Sort
 |  |
 | ------- |
