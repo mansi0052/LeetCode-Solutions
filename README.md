@@ -150,6 +150,7 @@
 | [0300-longest-increasing-subsequence](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0318-maximum-product-of-word-lengths](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0318-maximum-product-of-word-lengths) |
+| [0321-create-maximum-number](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0321-create-maximum-number) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 ## Hash Table
 |  |
@@ -247,6 +248,7 @@
 | [0234-palindrome-linked-list](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0283-move-zeroes) |
 | [0295-find-median-from-data-stream](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0295-find-median-from-data-stream) |
+| [0321-create-maximum-number](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0321-create-maximum-number) |
 ## String
 |  |
 | ------- |
@@ -454,6 +456,7 @@
 | [0227-basic-calculator-ii](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0227-basic-calculator-ii) |
 | [0232-implement-queue-using-stacks](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0234-palindrome-linked-list) |
+| [0321-create-maximum-number](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0321-create-maximum-number) |
 ## Matrix
 |  |
 | ------- |
@@ -488,6 +491,7 @@
 | [0134-gas-station](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0134-gas-station) |
 | [0135-candy](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0135-candy) |
 | [0179-largest-number](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0179-largest-number) |
+| [0321-create-maximum-number](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0321-create-maximum-number) |
 ## Algorithm X
 |  |
 | ------- |
@@ -517,6 +521,7 @@
 |  |
 | ------- |
 | [0085-maximal-rectangle](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0085-maximal-rectangle) |
+| [0321-create-maximum-number](https://github.com/mansi0052/LeetCode-Solutions/tree/master/0321-create-maximum-number) |
 ## Tree
 |  |
 | ------- |
